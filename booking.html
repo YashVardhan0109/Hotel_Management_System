@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Booking - LuxuryStay</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h2>LuxuryStay</h2>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <nav id="navMenu">
+        <a href="index.html">Home</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="booking.html">Book</a>
+    </nav>
+</header>
+
+<section class="booking">
+    <h2>Book Your Stay</h2>
+
+    <form onsubmit="generateInvoice(event)">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="text" id="roomType" placeholder="Room Type">
+        <button type="submit">Confirm Booking</button>
+        <form onsubmit="generateInvoice(event)">
+    </form>
+</section>
+<div id="invoiceModal" class="modal">
+    <div class="modal-content">
+        <h2>Booking Confirmed 🎉</h2>
+        <p id="invoiceDetails"></p>
+        <button onclick="closeModal()">OK</button>
+    </div>
+</div>
+<script>
+window.onload = function() {
+    document.getElementById("roomType").value = localStorage.getItem("room");
+}
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>

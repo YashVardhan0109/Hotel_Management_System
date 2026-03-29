@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rooms - LuxuryStay</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h2>LuxuryStay</h2>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <nav id="navMenu">
+        <a href="index.html">Home</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="booking.html">Book</a>
+    </nav>
+</header>
+
+<section class="rooms">
+    <h2 id="delhi">Delhi Rooms</h2>
+
+    <div class="room-container">
+
+        <div class="room-card">
+            <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=800&auto=format&fit=crop">
+            <div class="room-info">
+                <h3>Deluxe Room</h3>
+                <p>📍 Delhi | ⭐ 4.5</p>
+                <p class="price">₹2500 / night</p>
+                <button onclick="bookRoom('Deluxe Room', 2500)">Book Now</button>
+            </div>
+        </div>
+        
+        <div class="room-card">
+            <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=800&auto=format&fit=crop">
+            <div class="room-info">
+                <h3>Deluxe Room</h3>
+                <p>📍 Delhi | ⭐ 4.5</p>
+                <p class="price">₹2500 / night</p>
+                <button onclick="bookRoom('Deluxe Room', 2500)">Book Now</button>
+            </div>
+        </div>
+
+        <div class="room-card">
+            <img src="https://images.unsplash.com/photo-1560185893-a55cbc8c57e8?w=800&auto=format&fit=crop">
+            <div class="room-info">
+                <h3>Luxury Suite</h3>
+                <p>📍 Delhi | ⭐ 4.8</p>
+                <p class="price">₹5000 / night</p>
+                <button onclick="bookRoom('Luxury Suite', 5000)">Book Now</button>
+            </div>
+        </div>
+
+    </div>
+
+    <h2 id="goa">Goa Rooms</h2>
+
+    <div class="room-container">
+        <div class="room-card">
+            <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&auto=format&fit=crop">
+            <div class="room-info">
+                <h3>Luxury Suite</h3>
+                <p>📍 Goa | ⭐ 4.8</p>
+                <p class="price">₹5000 / night</p>
+                <button onclick="bookRoom('Luxury Suite', 5000)">Book Now</button>
+            </div>
+        </div>
+
+        <div class="room-card">
+            <img src="https://images.unsplash.com/photo-1576675784201-0e142b423952?w=800&auto=format&fit=crop">
+            <div class="room-info">
+                <h3>Luxury Suite</h3>
+                <p>📍 Goa | ⭐ 4.8</p>
+                <p class="price">₹5000 / night</p>
+                <button onclick="bookRoom('Luxury Suite', 5000)">Book Now</button>
+            </div>
+        </div>
+
+        <div class="room-card">
+            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=800&auto=format&fit=crop">
+            <div class="room-info">
+                <h3>Luxury Suite</h3>
+                <p>📍 Goa | ⭐ 4.8</p>
+                <p class="price">₹5000 / night</p>
+                <button onclick="bookRoom('Luxury Suite', 5000)">Book Now</button>
+            </div>
+        </div>
+
+    </div>
+
+    <h2 id="mumbai">Mumbai Rooms</h2>
+
+    <div class="room-container">
+        <div class="room-card">
+            <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800&auto=format&fit=crop">
+            <div class="room-info">
+                <h3>Executive Room</h3>
+                <p>📍 Mumbai | ⭐ 4.6</p>
+                <p class="price">₹3500 / night</p>
+                <button onclick="bookRoom('Executive Room', 3500)">Book Now</button>
+            </div>
+        </div>
+
+        <div class="room-card">
+            <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800&auto=format&fit=crop">
+            <div class="room-info">
+                <h3>Executive Room</h3>
+                <p>📍 Mumbai | ⭐ 4.6</p>
+                <p class="price">₹3500 / night</p>
+                <button onclick="bookRoom('Executive Room', 3500)">Book Now</button>
+            </div>
+        </div>
+
+        <div class="room-card">
+            <img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?w=800&auto=format&fit=crop">
+            <div class="room-info">
+                <h3>Executive Room</h3>
+                <p>📍 Mumbai | ⭐ 4.6</p>
+                <p class="price">₹3500 / night</p>
+                <button onclick="bookRoom('Executive Room', 3500)">Book Now</button>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

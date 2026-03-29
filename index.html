@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LuxuryStay Hotel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<header>
+    <h2>LuxuryStay</h2>
+
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <nav id="navMenu">
+        <a href="#">Home</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="booking.html">Book</a>
+    </nav>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+
+    <div class="carousel">
+
+        <div class="slide active">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1600&auto=format&fit=crop">
+        </div>
+
+        <div class="slide">
+            <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=1600&auto=format&fit=crop">
+        </div>
+
+        <div class="slide">
+            <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1600&auto=format&fit=crop">
+        </div>
+
+        <div class="slide">
+            <img src="https://images.unsplash.com/photo-1521783593447-5702b9bfd267?w=1600&auto=format&fit=crop">
+        </div>
+
+    </div>
+
+    <div class="overlay">
+        <h1>Discover Your Perfect Stay</h1>
+        <p>Luxury rooms at affordable prices</p>
+
+        <div class="search-box">
+            <input type="text" id="destination" placeholder="Enter city">
+<label for="fromDate"></label>
+    <input type="date" id="fromDate">
+<label for="toDate"></label>
+    <input type="date" id="toDate">
+
+<button onclick="searchHotels()">Search</button>
+        </div>
+    </div>
+
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 LuxuryStay Hotel | Designed by Yash Vardhan</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
